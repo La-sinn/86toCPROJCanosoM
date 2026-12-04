@@ -57,15 +57,3 @@ Each input size was executed for **50 runs**, and the average execution time was
 1. Open `Project1.vcxproj` in Visual Studio.
 2. Select the **x64** platform configuration.
 3. Build and run the project to view the correctness checks and execution time benchmarks in the console.
-
----
-
-## Limitations of the Analysis
-
-### 10-Row Dataset Outlier
-
-The 10-row dataset exhibits a disproportionately large performance gap between C and Assembly compared to larger input sizes.
-
-### 10,000,000-Row Dataset Anomaly
-
-Across repeated test executions, the 10,000,000-row dataset consistently completed in less time than the 7,500,000-row dataset for both implementations. 
